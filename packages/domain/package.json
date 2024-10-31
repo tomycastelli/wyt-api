@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "tsc",
-    "dev": "tsc --watch"
+    "build": "node init && tsc",
+    "dev": "node init && tsc --watch"
   },
   "exports": {
     "types": "./src/index.ts",

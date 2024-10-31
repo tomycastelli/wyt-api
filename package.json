@@ -2,16 +2,19 @@
   "name": "wyt-api",
   "private": true,
   "scripts": {
-    "build": "turbo run build",
-    "dev": "turbo run dev",
+    "build": "node init && turbo run build",
+    "dev": "node init && turbo run dev",
     "format-and-lint": "biome check .",
     "format-and-lint:fix": "biome check . --write",
-    "format-and-lint:fix-unsafe": "biome check . --write --unsafe"
+    "format-and-lint:fix-unsafe": "biome check . --write --unsafe",
+    "preinstall": "node dist/setup.js"
   },
   "devDependencies": {
-    "typescript": "5.6.2",
     "@biomejs/biome": "1.9.2",
-    "turbo": "latest"
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
+    "turbo": "latest",
+    "typescript": "5.6.2"
   },
   "packageManager": "pnpm@9.10.0",
   "engines": {

@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "build": "tsc"
+    "dev": "node init && tsx watch src/index.ts",
+    "build": "node init && tsc"
   },
   "dependencies": {
     "@hono/arktype-validator": "^2.0.0",

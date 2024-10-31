@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "tsc",
-    "dev": "tsc --watch",
+    "build": "node init && tsc",
+    "dev": "node init && tsc --watch",
     "generate": "drizzle-kit generate --config=src/repositories/drizzle.config.ts",
     "migrate": "drizzle-kit migrate --config=src/repositories/drizzle.config.ts",
     "db-push": "drizzle-kit push --config=src/repositories/drizzle.config.ts"
